@@ -2,8 +2,6 @@
 
 ### Senior Laravel Engineer | SaaS, E-Commerce & API Specialist
 
-**20+ years of experience** · **$100K+ earned on Upwork** · **160+ jobs** · **Upwork member since 2011**
-
 I design, build, and scale production web applications with PHP and Laravel. My work spans SaaS platforms, high-traffic e-commerce systems, online marketplaces, and secure APIs. I focus on performance, security, maintainability, and solutions that support long-term business growth.
 
 ## What I can help with
@@ -41,6 +39,5 @@ I collaborate with founders, product managers, and engineering teams to turn com
 
 ## Connect
 
-- [Upwork profile](https://www.upwork.com/freelancers/~01d345ff0e80cf87ef)
 - [GitHub](https://github.com/ashiq)
-- [EzeAD](https://www.ezead.com)
+- 
