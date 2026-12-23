@@ -4,7 +4,29 @@
 
 I lead teams and write PHP and Laravel code for marketplaces, SaaS products and e-commerce platforms. I work with founders from the first architecture decisions through release and production support.
 
-## Featured project · [Relay](https://github.com/ashiq/laravel-saas-platform)
+## Featured projects
+
+[**Folio** · AI support inbox](#folio) &nbsp; · &nbsp; [**Relay** · Multi-tenant SaaS](#relay)
+
+<a id="folio"></a>
+
+### [Folio · AI support inbox](https://github.com/ashiq/laravel-ai-support-platform)
+
+[![Folio quality](https://github.com/ashiq/laravel-ai-support-platform/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/ashiq/laravel-ai-support-platform/actions/workflows/quality.yml) &nbsp; **Laravel 13 · PHP · PostgreSQL · Redis · Ollama**
+
+How should a support assistant respond when it can't find a policy? Folio hands the ticket to a person. When it finds evidence, the agent can compare the proposed reply with the source, edit it and record a decision.
+
+[![Folio support inbox showing an annual renewal question, the draft reply and its refund policy source](https://raw.githubusercontent.com/ashiq/laravel-ai-support-platform/main/docs/inbox.png)](https://github.com/ashiq/laravel-ai-support-platform)
+
+- **Retrieval and streaming** — The default mode quotes ranked passages. An optional local Ollama model streams generated drafts with numbered citations.
+- **Human review** — Missing or invalid citations trigger a handoff. Approval saves the final reply without sending an email.
+- **Queue reliability** — Revision checks prevent a delayed worker from overwriting a handoff or an approved reply.
+
+[Run locally](https://github.com/ashiq/laravel-ai-support-platform#run-on-your-laptop) · [Architecture](https://github.com/ashiq/laravel-ai-support-platform/blob/main/docs/architecture.md) · [Worker code](https://github.com/ashiq/laravel-ai-support-platform/blob/main/app/Jobs/DraftReply.php) · [Tests](https://github.com/ashiq/laravel-ai-support-platform/blob/main/tests/Feature/InboxTest.php)
+
+<a id="relay"></a>
+
+### [Relay](https://github.com/ashiq/laravel-saas-platform)
 
 [![Quality and release](https://github.com/ashiq/laravel-saas-platform/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/ashiq/laravel-saas-platform/actions/workflows/quality.yml) &nbsp; **Laravel 13 · PHP 8.4/8.5 · PostgreSQL · Redis · Docker**
 
