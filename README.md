@@ -1,66 +1,40 @@
 # Ashiq Mustafa Shah
 
-### Senior Laravel Engineer | Technical Lead | PHP & Backend Architecture
+### Senior Laravel Engineer & Technical Lead
 
-**20+ Years of Software Engineering Experience**
+**20+ years in software development** · Pakistan (UTC+5) · Open to long-term remote roles with US and international teams
 
-🌍 Open to international remote opportunities and long-term engineering roles.
+I lead engineering teams and write PHP and Laravel code for marketplaces, SaaS products and e-commerce platforms. I work directly with founders and product teams, from choosing an architecture to supporting the application after launch.
 
-I am a hands-on software engineer and technical leader with over two decades of experience developing production web applications, leading development teams, and delivering software for international clients.
+## Selected production work
 
-I specialize in PHP, Laravel, backend architecture, SaaS platforms, e-commerce systems, online marketplaces, and API-driven applications.
+### [Eze.Autos](https://eze.autos/) · Automotive marketplace
 
-My work combines technical leadership with active development, from architectural decisions and code reviews to implementation, deployment, and production support.
+I worked with the team to help buyers compare vehicles and follow changes in asking prices.
 
-## 🚀 Core Expertise
+- Buyers can compare up to **four vehicles**, highlight only the differences and contact a seller directly from the comparison.
+- We added asking-price history and price watches so buyers can track listings over time.
+- We fixed listing errors caused by missing brand and location data and added a clear empty state for searches with no matches.
 
-- **Backend Engineering** — PHP, Laravel, application architecture, reusable services and legacy modernization.
-- **Technical Leadership** — Engineering team management, mentoring, code reviews, technical planning and delivery.
-- **System Architecture** — Scalable applications, database design, caching and performance optimization.
-- **SaaS & E-Commerce** — Multi-vendor marketplaces, subscriptions, billing and payment integrations.
-- **API Development** — RESTful APIs, authentication and third-party integrations.
-- **AI Integration** — AI-powered application features, automation and AI-assisted development.
-- **DevOps** — Cloud infrastructure, deployment pipelines, monitoring and production maintenance.
+### [EzeAD](https://www.ezead.com/) · Classifieds marketplace
 
-## 🏗️ Selected Production Projects
+I lead development and contribute code for a platform serving multiple regions and languages.
 
-### 🚗 [Eze.Autos](https://eze.autos/)
+- Improved translation caching and duplicate request handling to avoid repeated work.
+- Integrated Google Places into location search and added a fallback when the primary map service is unavailable.
+- Added configurable controls for AI usage and supported development of marketplace memberships.
 
-**Automotive Marketplace · Live**
+### [EzeAD Work](https://ezead.work/) · Recruitment platform
 
-Contributed to the development and launch of an automotive marketplace connecting vehicle buyers, sellers and dealerships.
+I contributed to account integration and the workflows employers and job seekers use to connect.
 
-Key features delivered with the engineering team include
+## How I lead engineering teams
 
-- Side-by-side comparison of up to four vehicles.
-- Advanced vehicle search and filtering.
-- Multi-country location and marketplace support.
-- Price tracking and price-drop notification functionality.
-- Improved listing management and search reliability.
-- Responsive user interfaces with light and dark modes.
+I break product requirements into milestones, review architecture and code with developers, and mentor teammates through implementation. I stay involved through testing, release and production support.
 
-### 🌐 [EzeAD](https://www.ezead.com/)
+On Eze.Autos, for example, our team took vehicle comparison beyond a specifications table. We kept buyers’ selections as they browsed, gave them a filter for differences and connected the comparison directly to seller inquiries.
 
-**Multi-Category Classifieds Marketplace · Live**
-
-Providing technical leadership and hands-on development for a marketplace connecting individuals and businesses across multiple categories and regions.
-
-Selected engineering contributions include
-
-- Improved translation caching and duplicate request handling.
-- Modernized location search using Google Places API.
-- Enhanced map reliability through automatic fallback support.
-- Implemented configurable AI usage controls.
-- Improved listing reliability and application performance.
-- Supported membership features and marketplace development.
-
-### 💼 EzeAD Work
-
-**Employment & Recruitment Platform**
-
-Contributed to the development of a recruitment platform connecting employers and job seekers, with a focus on usability, account integration and recruitment workflows.
-
-## 💻 Technology Stack
+## Technical stack
 
 | Area | Technologies |
 |---|---|
@@ -74,51 +48,8 @@ Contributed to the development of a recruitment platform connecting employers an
 | **Infrastructure** | Nginx, Apache, Cloudflare, CI/CD |
 | **Development** | Git, GitHub, Automated Testing, AI-Assisted Development |
 
-## 👨‍💻 Technical Leadership
+## Working with me
 
-I remain actively involved in software development while guiding engineering teams through complex projects.
+I’m interested in senior PHP, Laravel, backend and full-stack engineering roles, as well as technical lead and engineering management positions. I especially enjoy modernizing existing systems, designing APIs and helping teams maintain products over the long term.
 
-My responsibilities include
-
-- Defining application architecture and technical direction.
-- Reviewing code and maintaining engineering standards.
-- Mentoring developers and supporting their professional growth.
-- Breaking complex requirements into achievable milestones.
-- Identifying technical risks and resolving production issues.
-- Collaborating directly with international clients, founders and product teams.
-- Managing releases and long-term application maintenance.
-
-## 🏢 Additional Industry Experience
-
-Throughout my career, I have worked on applications across multiple industries.
-
-- Enterprise e-commerce and order management
-- SaaS and subscription-based platforms
-- Online marketplaces and auction systems
-- Automotive and recruitment platforms
-- Healthcare and appointment management
-- Real estate and property management
-- Business process automation
-
-## 🔒 Professional Confidentiality
-
-A significant portion of my professional work is maintained in private repositories and protected by client confidentiality agreements and NDAs.
-
-I respect client intellectual property and confidentiality. I am happy to discuss my engineering experience, architectural decisions and problem-solving approaches within those obligations.
-
-## 🤝 Open to Opportunities
-
-I am interested in international remote positions as a
-
-- **Senior Laravel Developer**
-- **Senior PHP Engineer**
-- **Technical Lead**
-- **Senior Backend Engineer**
-- **Senior Full-Stack Developer**
-- **Software Engineering Manager**
-
-I particularly enjoy working with teams building long-term products, modernizing existing applications and solving complex engineering challenges.
-
----
-
-*Building reliable software, developing engineering talent and solving real business problems for over two decades.*
+Much of my client work is private. I’m happy to discuss architecture, trade-offs and production issues while respecting client confidentiality.
